@@ -1,4 +1,4 @@
-# Chillar: "RIP Goa Plans" Launch Campaign
+# Chillar: Launch Campaign and Seed Pitch
 
 **How do you get students to save money together, when every group trip dies in the WhatsApp chat with the same cause of death: "broke"?**
 
@@ -25,6 +25,16 @@ Jar is gold-first and solo. Chillar is goal-first and social. The brand is the f
 
 Saving costs students nothing. Chillar earns on what happens to the money afterwards.
 
+## From campaign to venture
+
+I then took Chillar from a campaign to a seed-stage venture case for the Scaling New Ventures course. The pitch widens the market to 18 to 30 year olds, students and first-jobbers, and positions Chillar as the first money app for young India's shared goals.
+
+| | |
+|---|---|
+| The raise | ₹3.5 crore seed for 18 months of runway, 17.5% at ₹20 crore post-money |
+| Year 3 ambition | ₹17 crore exit ARR and an LTV to CAC ratio of 7.5x |
+| Product | Round-ups on every UPI payment, Squad Jars for shared goals, partner bookings, and regulated investment through an overnight fund and a gold ETF fund of funds |
+
 ## What is in this repository
 
 | File | What it is |
@@ -34,8 +44,11 @@ Saving costs students nothing. Chillar earns on what happens to the money afterw
 | [Campaign brief (PDF)](Chillar_Campaign_Brief.pdf) | One-page creative brief |
 | [The Reel (MP4)](Chillar_Reel_RIP_Goa_Plans.mp4) | The final 55-second hero Reel |
 | [Landing page](index.html) | The campaign landing page, also hosted live (see the link in the About panel) |
+| [Seed pitch deck (PDF)](venture-pitch/Chillar_Investor_Pitch.pdf) | 18-slide investor pitch: the idea, why now, product, segment and positioning, product-market fit, pilot scorecard, unit economics, funding path, use of funds and the ask |
+| [Market research and investor evaluation (PDF)](venture-pitch/Chillar_Market_Research_and_Investor_Evaluation.pdf) | Market sizing (TAM, SAM, SOM), competitor map and an investor's view of the risks |
+| [Three-year model (Excel)](venture-pitch/Chillar_3_Year_Model.xlsx) | Users, revenue, unit economics and cash runway over three years |
 | [App prototype](app/index.html) | Clickable six-screen prototype of the Chillar app, live at https://pransh18.github.io/chillar-campaign/app/ |
 
 ---
 
-PGDM coursework (Designing Branding Campaigns), Great Lakes Institute of Management, Chennai. Chillar is a hypothetical product. Team project.
+PGDM coursework (Designing Employer Branding Campaigns and Scaling New Ventures), Great Lakes Institute of Management, Chennai, 2026. Chillar is a hypothetical product.
